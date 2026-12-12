@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a">
+<title>You Are My Sunshine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="ready" class="screen">
+<h1></h1>
+<button id="play" aria-label="Play"><span class="play-icon">▶</span><span>Tap to begin</span></button>
+<p id="error" role="status"></p>
+</section>
+<section id="performance" class="screen" hidden><img src="meme.jpeg" alt="You are my sunshine LeBron meme"></section>
+<section id="finished" class="screen" hidden>
+<h1>You Are My Sunshine</h1><div class="crown">♛</div>
+<button id="replay"><span class="replay-icon">↻</span><span>Replay</span></button>
+</section>
+</main>
+<audio id="song" src="meme_song.mp3" preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
